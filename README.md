@@ -1,3 +1,5 @@
+> This snapshot is outdated. Current docs: [noventia.xyz/docs](https://noventia.xyz/docs)
+
 # Noventia method
 
 How Noventia reads Solana: what a fact is and what proves it, how warnings and levels are made, what the rules count, and how a freeze is appealed. Everything here is the text Noventia publishes at https://noventia.xyz/docs, kept as plain files so a change of the method can be followed line by line.
