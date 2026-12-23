@@ -2,7 +2,7 @@
 
 # Noventia method
 
-How Noventia reads Solana: what a fact is and what proves it, how warnings and levels are made, what the rules count, and how a freeze is appealed. Everything here is the text Noventia publishes at https://noventia.xyz/docs, kept as plain files so a change of the method can be followed line by line.
+How Noventia reads Solana: what a fact is and what proves it, how warnings and levels are made, what the rules count, and how a freeze is appealed. Everything here is the text Noventia publishes at https://noventia.xyz/docs, as it stood at the commit named below. The text in force is on the site.
 
 Noventia builds a passport from what a wallet did, with a transaction behind every fact. The method has a few rules that hold everywhere:
 
@@ -21,7 +21,7 @@ Noventia builds a passport from what a wallet did, with a transaction behind eve
 | [Facts and proofs](method/facts-and-proofs.md) | A fact is something that happened, with the transactions that prove it. No proof, no fact. |
 | [Branches](method/branches.md) | A passport is split into branches, each with its own EP and its own level, and nothing adds them up. |
 | [Warnings](method/warnings.md) | Four warning levels, each shown with the facts behind it, and the exact rules the developer card uses. |
-| [Cases and the council](method/cases-and-council.md) | How to appeal a freeze or a mark today, and how the council planned for stage 3 is to decide cases. |
+| [Cases and the council](method/cases-and-council.md) | How to appeal a freeze or a mark. Noventia decides each appeal. The council this page describes is not on the roadmap. |
 
 ### Rules and thresholds
 
@@ -60,8 +60,8 @@ The thresholds of the signals that link wallets are not published. The pages say
 
 ## Questions, corrections, appeals
 
-* A question or a correction of the method: open an issue here, or write to support@noventia.app.
-* An appeal of a freeze or a mark: the Appeal button on the passport, or support@noventia.app with the case id. Appeals are not handled in issues, so that nobody has to name a wallet in public.
+* A question or a correction of the method: open an issue here, or write to support@noventia.xyz.
+* An appeal of a freeze or a mark: the Appeal button on the passport, or support@noventia.xyz with the case id. Appeals are not handled in issues, so that nobody has to name a wallet in public.
 * A vulnerability: https://noventia.xyz/docs/reporting-vulnerabilities.
 
 ## License
